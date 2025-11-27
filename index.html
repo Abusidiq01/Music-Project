@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>music_pro</title>
+  </head>
+  <body class="bg-primary">
+    <main id="app" class="min-h-screen max-w-[1200px] mx-auto p-10 mb-20">
+      <header class="text-white flex items-center gap-20">
+        <div class="text-4xl flex items-center gap-5 capitalize">
+          <ion-icon name="musical-notes-outline"></ion-icon>
+          <h1>music</h1>
+        </div>
+
+        <section class="flex items-center gap-5 text-xl">
+          <ion-icon name="search-outline"></ion-icon>
+          <input
+            type="text"
+            placeholder="search artists/ songs"
+            class="outline-0"
+          />
+        </section>
+      </header>
+      <!-- links -->
+      <section class="flex gap-10 my-10">
+        <aside class="">
+          <div
+            class="py-8 px-3 gap-8 grid bg-gray-dark rounded-4xl text-gray-400 text-2xl"
+          >
+            <ion-icon name="home" class="text-lime"></ion-icon>
+            <ion-icon name="albums"></ion-icon>
+            <ion-icon name="easel"></ion-icon>
+            <ion-icon name="barcode"></ion-icon>
+          </div>
+          <div
+            class="py-8 px-3 gap-8 grid bg-gray-dark rounded-4xl text-gray-400 text-2xl mt-5"
+          >
+            <ion-icon name="person"></ion-icon>
+            <ion-icon name="log-out"></ion-icon>
+          </div>
+        </aside>
+
+        <!-- current song -->
+        <div class="flex-1 grid gap-10 grid-cols-5">
+          <section class="col-span-3 rounded-4xl overflow-hidden">
+            <img
+              src="./china-arch.jpg"
+              class="main_pic w-full h-96 object-cover"
+              alt=""
+              id="cover"
+            />
+          </section>
+          <!-- top chart -->
+          <section class="col-span-2">
+            <h2 class="text-white text2xl">Top Chart</h2>
+            <!-- top songs -->
+            <div
+              class="grid gap-5 mt-5 max-h-[330px] overflow-hidden hover:overflow-auto pr-3"
+              id="top_song"
+            ></div>
+          </section>
+
+          <!-- new releases -->
+          <section class="text-white col-span-5">
+            <h2 class="text-2xl mb-5">New Releases</h2>
+
+            <div class="swiper h-60 w-full">
+              <div class="swiper-wrapper"></div>
+              <div
+                class="swiper-custom-next size-10 rounded-full grid place-items-center absolute bottom-0 right-0 bg-white text-primary hover:bg-gray-200 text-xl"
+              >
+                <ion-icon name="chevron-forward-circle-outline"></ion-icon>
+              </div>
+
+              <div
+                class="swiper-custom-prev size-10 rounded-full grid place-items-center absolute bottom-0 right-14 bg-white text-primary hover:bg-gray-200 text-xl"
+              >
+                <ion-icon name="chevron-back-circle-outline"></ion-icon>
+              </div>
+            </div>
+          </section>
+          <!-- Popular around you -->
+          <section class="text-white col-span-5">
+            <h2 class="text-2xl mb-5">Popular around you</h2>
+
+            <div class="swiper h-60 w-full popular">
+              <div class="swiper-wrapper"></div>
+              <div
+                class="swiper-custom-next size-10 rounded-full grid place-items-center absolute bottom-0 right-0 bg-white text-primary hover:bg-gray-200 text-xl"
+              >
+                <ion-icon name="chevron-forward-circle-outline"></ion-icon>
+              </div>
+
+              <div
+                class="swiper-custom-prev size-10 rounded-full grid place-items-center absolute bottom-0 right-14 bg-white text-primary hover:bg-gray-200 text-xl"
+              >
+                <ion-icon name="chevron-back-circle-outline"></ion-icon>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      class="fixed w-full p-5 hidden justify-baseline gap-10 bg-gray-dark text-white left-0 bottom-0 z-50"
+    ></footer>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <!-- <script src="data.js"></script> -->
+
+    <script type="module" src="/src/main.js" defer></script>
+  </body>
+</html>

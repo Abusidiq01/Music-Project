@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #1d2123;
+  --color-indigo: #609eaf;
+  --color-gray-light: #4f524f;
+  --color-lime: #facd66;
+  --color-gray-dark: #1a1e1f;
+}
+
+@layer base {
+  ion-icon {
+    @apply cursor-pointer;
+  }
+}
+body {
+  user-select: none;
+  /* pointer-events: none; */
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #facd66;
+  border-radius: 5px;
+}
+
+.swiper-slide {
+  @apply max-h-48;
+}
+
+.swiper-wrapper {
+  @apply max-h-fit;
+}
+
+input[type="range"] {
+  height: 3px;
+  accent-color: #facd66;
+}
+
+
